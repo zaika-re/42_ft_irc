@@ -157,6 +157,11 @@ size_t Channel::getLimitUser() const
     return limit_user;
 }
 
+std::vector<Client*> Channel::getClientList() const
+{
+    return client_list;
+}
+
 //SETTER
 void Channel::setTopic(const std::string &topic)
 {

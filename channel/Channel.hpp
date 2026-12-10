@@ -44,6 +44,7 @@ class Channel
     bool hasClient(const Client *client) const; 
     
     //GETTER
+    std::vector<Client*> getClientList() const;
     std::string getTopic() const;
     std::string getPassword() const;
     std::string getName() const;
